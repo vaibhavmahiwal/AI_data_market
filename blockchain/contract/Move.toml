@@ -1,0 +1,27 @@
+[package]
+name = "AiMarketplace"
+version = "1.0.0"
+authors = ["Move the Future Hackathon Team"]
+upgrade_policy = "compatible"
+
+[addresses]
+# The definitive address for deployment and linking: 0xb32a...
+ai_marketplace = "0x0c17dbd4ed61ca02c122d3e63d142fa0375bc967dfb68fc50f7c31da601d1983"
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-core.git"
+# Using 'devnet' branch for consistency
+rev = "devnet" 
+subdir = "aptos-move/framework/aptos-framework"
+
+[dependencies.AptosStdlib]
+git = "https://github.com/aptos-labs/aptos-core.git"
+# Using 'devnet' branch
+rev = "devnet"
+subdir = "aptos-move/framework/aptos-stdlib"
+
+[dependencies.AptosTokenObjects]
+git = "https://github.com/aptos-labs/aptos-core.git"
+# Using 'devnet' branch
+rev = "devnet"
+subdir = "aptos-move/framework/aptos-token-objects"
